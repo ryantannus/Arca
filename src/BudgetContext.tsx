@@ -8,6 +8,7 @@ type BudgetContextValue = {
   budgets: Budgets;
   addExpense: (expense: Omit<Expense, 'id' | 'date'>) => void;
   deleteExpense: (id: string) => void;
+  restoreExpense: (expense: Expense) => void;
   setBudget: (category: Category, amount: number) => void;
   spentThisMonth: (category?: Category) => number;
 };
@@ -43,6 +44,10 @@ export function BudgetProvider({ children }: { children: React.ReactNode }) {
 
   const deleteExpense = (id: string) => setExpenses((prev) => prev.filter((e) => e.id !== id));
 
+  // Put a deleted expense back (for "Undo"), keeping newest first
+  const restoreExpense = (expense: Expense) =>
+    setExpenses((prev) => [...prev, expense].sort((a, b) => b.date.localeCompare(a.date)));
+
   const setBudget = (category: Category, amount: number) =>
     setBudgets((prev) => ({ ...prev, [category]: amount }));
 
@@ -59,7 +64,7 @@ export function BudgetProvider({ children }: { children: React.ReactNode }) {
   };
 
   return (
-    <BudgetContext.Provider value={{ expenses, budgets, addExpense, deleteExpense, setBudget, spentThisMonth }}>
+    <BudgetContext.Provider value={{ expenses, budgets, addExpense, deleteExpense, restoreExpense, setBudget, spentThisMonth }}>
       {children}
     </BudgetContext.Provider>
   );
