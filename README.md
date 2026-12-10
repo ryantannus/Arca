@@ -9,12 +9,13 @@ A cozy budgeting app for iPhone. Your budget is a house with 4 rooms, and each r
 
 ## Features
 
-- **House view (Home):** 4 rooms in a 2×2 grid, each with spent / goal, a progress bar and a tidy / cluttered / messy status
+- **House view (Home):** a dollhouse with 4 rooms, each showing spent / goal, a progress bar and a Tidy / Cluttered / Messy status chip
+- **ⓘ on every room** explains what spending belongs there
 - **4 room screens:** Living Room (Fun), Kitchen (Food), Bedroom (Bills), Garage (Transportation)
 - **Monthly goals:** set a budget for each room
 - **Add expenses** with an optional **receipt photo** (camera or photo library)
-- **Double-tap** an expense to delete it
-- **Live currency conversion** of this month's total into EUR and GBP
+- **Double-tap** an expense (or tap its trash can) to delete it, with **Undo**
+- **Live currency conversion** of what's left to spend into EUR and GBP
 - **Saved on device:** everything persists after closing the app
 - **Gentle alerts** when a room is getting close to its goal
 
