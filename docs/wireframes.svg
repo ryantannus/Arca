@@ -1,0 +1,291 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'>
+<rect x='0' y='0' width='1600' height='900' rx='0' fill='white' stroke='none' stroke-width='1.5'/>
+<text x='800.0' y='70' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='34' font-weight='bold' text-anchor='middle' fill='#2B2118'>Arca – Wireframes</text>
+<text x='800.0' y='105' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='15' font-weight='normal' text-anchor='middle' fill='#6B5B4A'>Home shows the house; tapping a room opens that room’s own screen (the room’s data is passed along).</text>
+<rect x='100' y='150' width='240' height='480' rx='28' fill='white' stroke='#333' stroke-width='2.5'/>
+<rect x='190.0' y='160' width='60' height='14' rx='7' fill='#333' stroke='none' stroke-width='1.5'/>
+<text x='120' y='202' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='18' font-weight='bold' text-anchor='start' fill='#333'>Arca</text>
+<text x='120' y='216' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='9' font-weight='normal' text-anchor='start' fill='#777'>December 2026</text>
+<rect x='116' y='226' width='208' height='76' rx='10' fill='#f4f4f4' stroke='#555' stroke-width='1.5'/>
+<text x='126' y='242' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='normal' text-anchor='start' fill='#777'>Left to spend</text>
+<text x='126' y='262' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='16' font-weight='bold' text-anchor='start' fill='#333'>$1,700.00</text>
+<rect x='126' y='270' width='188' height='5' rx='2.5' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<rect x='126' y='270' width='56.4' height='5' rx='2.5' fill='#999' stroke='none' stroke-width='1.5'/>
+<text x='126' y='291' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='normal' text-anchor='start' fill='#777'>≈ € · £ (live rates – API)</text>
+<polygon points='124,348 220.0,314 316,348' fill='#f4f4f4' stroke='#555' stroke-width='1.5'/>
+<rect x='130' y='348' width='180' height='212' rx='0' fill='white' stroke='#555' stroke-width='2'/>
+<rect x='130.0' y='348' width='90.0' height='106' rx='0' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='135.0' y='353' width='30' height='11' rx='5.5' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<text x='150.0' y='361.5' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6.5' font-weight='normal' text-anchor='middle' fill='#333'>Tidy</text>
+<circle cx='209.0' cy='359' r='5.5' fill='white' stroke='#555' stroke-width='1'/>
+<text x='209.0' y='361.5' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='middle' fill='#333'>i</text>
+<rect x='136.0' y='370' width='78.0' height='40' rx='5' fill='white' stroke='#555' stroke-width='1.5'/>
+<text x='175.0' y='381' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='bold' text-anchor='middle' fill='#333'>Living Room</text>
+<text x='175.0' y='391' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6.5' font-weight='normal' text-anchor='middle' fill='#777'>Fun money</text>
+<rect x='142.0' y='396' width='66.0' height='5' rx='2.5' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<rect x='142.0' y='396' width='16.5' height='5' rx='2.5' fill='#999' stroke='none' stroke-width='1.5'/>
+<rect x='165.0' y='416' width='20' height='18' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='165.0' y1='416' x2='185.0' y2='434' stroke='#555' stroke-width='1.2'/>
+<line x1='185.0' y1='416' x2='165.0' y2='434' stroke='#555' stroke-width='1.2'/>
+<rect x='130.0' y='438' width='90.0' height='16' rx='0' fill='#f4f4f4' stroke='#555' stroke-width='1'/>
+<rect x='220.0' y='348' width='90.0' height='106' rx='0' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='225.0' y='353' width='30' height='11' rx='5.5' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<text x='240.0' y='361.5' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6.5' font-weight='normal' text-anchor='middle' fill='#333'>Tidy</text>
+<circle cx='299.0' cy='359' r='5.5' fill='white' stroke='#555' stroke-width='1'/>
+<text x='299.0' y='361.5' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='middle' fill='#333'>i</text>
+<rect x='226.0' y='370' width='78.0' height='40' rx='5' fill='white' stroke='#555' stroke-width='1.5'/>
+<text x='265.0' y='381' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='bold' text-anchor='middle' fill='#333'>Kitchen</text>
+<text x='265.0' y='391' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6.5' font-weight='normal' text-anchor='middle' fill='#777'>Food</text>
+<rect x='232.0' y='396' width='66.0' height='5' rx='2.5' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<rect x='232.0' y='396' width='52.800000000000004' height='5' rx='2.5' fill='#999' stroke='none' stroke-width='1.5'/>
+<rect x='255.0' y='416' width='20' height='18' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='255.0' y1='416' x2='275.0' y2='434' stroke='#555' stroke-width='1.2'/>
+<line x1='275.0' y1='416' x2='255.0' y2='434' stroke='#555' stroke-width='1.2'/>
+<rect x='220.0' y='438' width='90.0' height='16' rx='0' fill='#f4f4f4' stroke='#555' stroke-width='1'/>
+<rect x='130.0' y='454' width='90.0' height='106' rx='0' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='135.0' y='459' width='30' height='11' rx='5.5' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<text x='150.0' y='467.5' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6.5' font-weight='normal' text-anchor='middle' fill='#333'>Tidy</text>
+<circle cx='209.0' cy='465' r='5.5' fill='white' stroke='#555' stroke-width='1'/>
+<text x='209.0' y='467.5' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='middle' fill='#333'>i</text>
+<rect x='136.0' y='476' width='78.0' height='40' rx='5' fill='white' stroke='#555' stroke-width='1.5'/>
+<text x='175.0' y='487' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='bold' text-anchor='middle' fill='#333'>Bedroom</text>
+<text x='175.0' y='497' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6.5' font-weight='normal' text-anchor='middle' fill='#777'>Bills and rent</text>
+<rect x='142.0' y='502' width='66.0' height='5' rx='2.5' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<rect x='142.0' y='502' width='33.0' height='5' rx='2.5' fill='#999' stroke='none' stroke-width='1.5'/>
+<rect x='165.0' y='522' width='20' height='18' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='165.0' y1='522' x2='185.0' y2='540' stroke='#555' stroke-width='1.2'/>
+<line x1='185.0' y1='522' x2='165.0' y2='540' stroke='#555' stroke-width='1.2'/>
+<rect x='130.0' y='544' width='90.0' height='16' rx='0' fill='#f4f4f4' stroke='#555' stroke-width='1'/>
+<rect x='220.0' y='454' width='90.0' height='106' rx='0' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='225.0' y='459' width='30' height='11' rx='5.5' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<text x='240.0' y='467.5' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6.5' font-weight='normal' text-anchor='middle' fill='#333'>Tidy</text>
+<circle cx='299.0' cy='465' r='5.5' fill='white' stroke='#555' stroke-width='1'/>
+<text x='299.0' y='467.5' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='middle' fill='#333'>i</text>
+<rect x='226.0' y='476' width='78.0' height='40' rx='5' fill='white' stroke='#555' stroke-width='1.5'/>
+<text x='265.0' y='487' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='bold' text-anchor='middle' fill='#333'>Garage</text>
+<text x='265.0' y='497' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6.5' font-weight='normal' text-anchor='middle' fill='#777'>Getting around</text>
+<rect x='232.0' y='502' width='66.0' height='5' rx='2.5' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<rect x='232.0' y='502' width='6.6000000000000005' height='5' rx='2.5' fill='#999' stroke='none' stroke-width='1.5'/>
+<rect x='255.0' y='522' width='20' height='18' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='255.0' y1='522' x2='275.0' y2='540' stroke='#555' stroke-width='1.2'/>
+<line x1='275.0' y1='522' x2='255.0' y2='540' stroke='#555' stroke-width='1.2'/>
+<rect x='220.0' y='544' width='90.0' height='16' rx='0' fill='#f4f4f4' stroke='#555' stroke-width='1'/>
+<rect x='116' y='574' width='208' height='22' rx='8' fill='#f4f4f4' stroke='#555' stroke-width='1.5'/>
+<text x='220.0' y='589' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7.5' font-weight='normal' text-anchor='middle' fill='#555'>Gentle alert: “Kitchen could use tidying”</text>
+<rect x='390' y='150' width='240' height='480' rx='28' fill='white' stroke='#333' stroke-width='2.5'/>
+<rect x='480.0' y='160' width='60' height='14' rx='7' fill='#333' stroke='none' stroke-width='1.5'/>
+<text x='408' y='200' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='9' font-weight='normal' text-anchor='start' fill='#555'>‹ Home</text>
+<text x='510.0' y='200' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' text-anchor='middle' fill='#333'>Living Room</text>
+<line x1='398' y1='208' x2='622' y2='208' stroke='#bbb'/>
+<rect x='404' y='216' width='212' height='98' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='414' y='224' width='22' height='20' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='414' y1='224' x2='436' y2='244' stroke='#555' stroke-width='1.2'/>
+<line x1='436' y1='224' x2='414' y2='244' stroke='#555' stroke-width='1.2'/>
+<rect x='554' y='226' width='52' height='14' rx='7' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<text x='580' y='236' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7.5' font-weight='bold' text-anchor='middle' fill='#333'>Tidy</text>
+<text x='414' y='264' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='17' font-weight='bold' text-anchor='start' fill='#333'>$150.00</text>
+<text x='414' y='277' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7.5' font-weight='normal' text-anchor='start' fill='#777'>left of $200 · Fun money</text>
+<rect x='414' y='284' width='192' height='5' rx='2.5' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<rect x='414' y='284' width='48.0' height='5' rx='2.5' fill='#999' stroke='none' stroke-width='1.5'/>
+<text x='414' y='304' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6.5' font-weight='normal' text-anchor='start' fill='#777'>What belongs here: Going out, movies, hobbies</text>
+<text x='408' y='330' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='start' fill='#777'>MONTHLY GOAL</text>
+<rect x='404' y='336' width='212' height='34' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='412' y='343' width='154' height='20' rx='6' fill='#f4f4f4' stroke='#555' stroke-width='1.5'/>
+<text x='420' y='357' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='normal' text-anchor='start' fill='#333'>200</text>
+<text x='590' y='357' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8.5' font-weight='bold' text-anchor='middle' fill='#B5835A'>Save</text>
+<text x='408' y='386' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='start' fill='#777'>ADD EXPENSE</text>
+<rect x='404' y='392' width='212' height='104' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='412' y='400' width='56' height='20' rx='6' fill='#f4f4f4' stroke='#555' stroke-width='1.5'/>
+<text x='418' y='414' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='normal' text-anchor='start' fill='#999'>$ 0.00</text>
+<rect x='474' y='400' width='134' height='20' rx='6' fill='#f4f4f4' stroke='#555' stroke-width='1.5'/>
+<text x='480' y='414' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='normal' text-anchor='start' fill='#999'>Note</text>
+<rect x='412' y='428' width='196' height='24' rx='7' fill='#efe3d6' stroke='none' stroke-width='1.5'/>
+<text x='510.0' y='444' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8.5' font-weight='bold' text-anchor='middle' fill='#8A5F3C'>Add Receipt Photo (camera)</text>
+<rect x='412' y='460' width='196' height='28' rx='7' fill='#B5835A' stroke='none' stroke-width='1.5'/>
+<text x='510.0' y='478' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='9.5' font-weight='bold' text-anchor='middle' fill='white'>Add Expense</text>
+<text x='408' y='512' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='start' fill='#777'>EXPENSES</text>
+<rect x='404' y='518' width='212' height='94' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<text x='412' y='531' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6' font-weight='normal' text-anchor='start' fill='#777'>Double-tap an expense or tap the trash to delete · Undo</text>
+<line x1='412' y1='538' x2='608' y2='538' stroke='#bbb'/>
+<rect x='414' y='543' width='24' height='24' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='414' y1='543' x2='438' y2='567' stroke='#555' stroke-width='1.2'/>
+<line x1='438' y1='543' x2='414' y2='567' stroke='#555' stroke-width='1.2'/>
+<rect x='446' y='548' width='70' height='6' rx='3' fill='#ddd' stroke='none' stroke-width='1.5'/>
+<rect x='446' y='558' width='40' height='5' rx='2.5' fill='#eee' stroke='none' stroke-width='1.5'/>
+<text x='580' y='559' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='bold' text-anchor='end' fill='#333'>$0.00</text>
+<rect x='588' y='548' width='12' height='14' rx='2' fill='white' stroke='#999' stroke-width='1'/>
+<line x1='412' y1='572' x2='608' y2='572' stroke='#bbb'/>
+<rect x='414' y='577' width='24' height='24' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='414' y1='577' x2='438' y2='601' stroke='#555' stroke-width='1.2'/>
+<line x1='438' y1='577' x2='414' y2='601' stroke='#555' stroke-width='1.2'/>
+<rect x='446' y='582' width='70' height='6' rx='3' fill='#ddd' stroke='none' stroke-width='1.5'/>
+<rect x='446' y='592' width='40' height='5' rx='2.5' fill='#eee' stroke='none' stroke-width='1.5'/>
+<text x='580' y='593' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='bold' text-anchor='end' fill='#333'>$0.00</text>
+<rect x='588' y='582' width='12' height='14' rx='2' fill='white' stroke='#999' stroke-width='1'/>
+<rect x='680' y='150' width='240' height='480' rx='28' fill='white' stroke='#333' stroke-width='2.5'/>
+<rect x='770.0' y='160' width='60' height='14' rx='7' fill='#333' stroke='none' stroke-width='1.5'/>
+<text x='698' y='200' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='9' font-weight='normal' text-anchor='start' fill='#555'>‹ Home</text>
+<text x='800.0' y='200' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' text-anchor='middle' fill='#333'>Kitchen</text>
+<line x1='688' y1='208' x2='912' y2='208' stroke='#bbb'/>
+<rect x='694' y='216' width='212' height='98' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='704' y='224' width='22' height='20' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='704' y1='224' x2='726' y2='244' stroke='#555' stroke-width='1.2'/>
+<line x1='726' y1='224' x2='704' y2='244' stroke='#555' stroke-width='1.2'/>
+<rect x='844' y='226' width='52' height='14' rx='7' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<text x='870' y='236' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7.5' font-weight='bold' text-anchor='middle' fill='#333'>Cluttered</text>
+<text x='704' y='264' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='17' font-weight='bold' text-anchor='start' fill='#333'>$90.00</text>
+<text x='704' y='277' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7.5' font-weight='normal' text-anchor='start' fill='#777'>left of $450 · Food</text>
+<rect x='704' y='284' width='192' height='5' rx='2.5' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<rect x='704' y='284' width='153.60000000000002' height='5' rx='2.5' fill='#999' stroke='none' stroke-width='1.5'/>
+<text x='704' y='304' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6.5' font-weight='normal' text-anchor='start' fill='#777'>What belongs here: Groceries, restaurants, coffee</text>
+<text x='698' y='330' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='start' fill='#777'>MONTHLY GOAL</text>
+<rect x='694' y='336' width='212' height='34' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='702' y='343' width='154' height='20' rx='6' fill='#f4f4f4' stroke='#555' stroke-width='1.5'/>
+<text x='710' y='357' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='normal' text-anchor='start' fill='#333'>450</text>
+<text x='880' y='357' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8.5' font-weight='bold' text-anchor='middle' fill='#B5835A'>Save</text>
+<text x='698' y='386' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='start' fill='#777'>ADD EXPENSE</text>
+<rect x='694' y='392' width='212' height='104' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='702' y='400' width='56' height='20' rx='6' fill='#f4f4f4' stroke='#555' stroke-width='1.5'/>
+<text x='708' y='414' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='normal' text-anchor='start' fill='#999'>$ 0.00</text>
+<rect x='764' y='400' width='134' height='20' rx='6' fill='#f4f4f4' stroke='#555' stroke-width='1.5'/>
+<text x='770' y='414' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='normal' text-anchor='start' fill='#999'>Note</text>
+<rect x='702' y='428' width='196' height='24' rx='7' fill='#efe3d6' stroke='none' stroke-width='1.5'/>
+<text x='800.0' y='444' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8.5' font-weight='bold' text-anchor='middle' fill='#8A5F3C'>Add Receipt Photo (camera)</text>
+<rect x='702' y='460' width='196' height='28' rx='7' fill='#B5835A' stroke='none' stroke-width='1.5'/>
+<text x='800.0' y='478' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='9.5' font-weight='bold' text-anchor='middle' fill='white'>Add Expense</text>
+<text x='698' y='512' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='start' fill='#777'>EXPENSES</text>
+<rect x='694' y='518' width='212' height='94' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<text x='702' y='531' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6' font-weight='normal' text-anchor='start' fill='#777'>Double-tap an expense or tap the trash to delete · Undo</text>
+<line x1='702' y1='538' x2='898' y2='538' stroke='#bbb'/>
+<rect x='704' y='543' width='24' height='24' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='704' y1='543' x2='728' y2='567' stroke='#555' stroke-width='1.2'/>
+<line x1='728' y1='543' x2='704' y2='567' stroke='#555' stroke-width='1.2'/>
+<rect x='736' y='548' width='70' height='6' rx='3' fill='#ddd' stroke='none' stroke-width='1.5'/>
+<rect x='736' y='558' width='40' height='5' rx='2.5' fill='#eee' stroke='none' stroke-width='1.5'/>
+<text x='870' y='559' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='bold' text-anchor='end' fill='#333'>$0.00</text>
+<rect x='878' y='548' width='12' height='14' rx='2' fill='white' stroke='#999' stroke-width='1'/>
+<line x1='702' y1='572' x2='898' y2='572' stroke='#bbb'/>
+<rect x='704' y='577' width='24' height='24' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='704' y1='577' x2='728' y2='601' stroke='#555' stroke-width='1.2'/>
+<line x1='728' y1='577' x2='704' y2='601' stroke='#555' stroke-width='1.2'/>
+<rect x='736' y='582' width='70' height='6' rx='3' fill='#ddd' stroke='none' stroke-width='1.5'/>
+<rect x='736' y='592' width='40' height='5' rx='2.5' fill='#eee' stroke='none' stroke-width='1.5'/>
+<text x='870' y='593' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='bold' text-anchor='end' fill='#333'>$0.00</text>
+<rect x='878' y='582' width='12' height='14' rx='2' fill='white' stroke='#999' stroke-width='1'/>
+<rect x='970' y='150' width='240' height='480' rx='28' fill='white' stroke='#333' stroke-width='2.5'/>
+<rect x='1060.0' y='160' width='60' height='14' rx='7' fill='#333' stroke='none' stroke-width='1.5'/>
+<text x='988' y='200' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='9' font-weight='normal' text-anchor='start' fill='#555'>‹ Home</text>
+<text x='1090.0' y='200' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' text-anchor='middle' fill='#333'>Bedroom</text>
+<line x1='978' y1='208' x2='1202' y2='208' stroke='#bbb'/>
+<rect x='984' y='216' width='212' height='98' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='994' y='224' width='22' height='20' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='994' y1='224' x2='1016' y2='244' stroke='#555' stroke-width='1.2'/>
+<line x1='1016' y1='224' x2='994' y2='244' stroke='#555' stroke-width='1.2'/>
+<rect x='1134' y='226' width='52' height='14' rx='7' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<text x='1160' y='236' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7.5' font-weight='bold' text-anchor='middle' fill='#333'>Tidy</text>
+<text x='994' y='264' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='17' font-weight='bold' text-anchor='start' fill='#333'>$450.00</text>
+<text x='994' y='277' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7.5' font-weight='normal' text-anchor='start' fill='#777'>left of $900 · Bills and rent</text>
+<rect x='994' y='284' width='192' height='5' rx='2.5' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<rect x='994' y='284' width='96.0' height='5' rx='2.5' fill='#999' stroke='none' stroke-width='1.5'/>
+<text x='994' y='304' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6.5' font-weight='normal' text-anchor='start' fill='#777'>What belongs here: Rent, utilities, phone, internet</text>
+<text x='988' y='330' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='start' fill='#777'>MONTHLY GOAL</text>
+<rect x='984' y='336' width='212' height='34' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='992' y='343' width='154' height='20' rx='6' fill='#f4f4f4' stroke='#555' stroke-width='1.5'/>
+<text x='1000' y='357' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='normal' text-anchor='start' fill='#333'>900</text>
+<text x='1170' y='357' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8.5' font-weight='bold' text-anchor='middle' fill='#B5835A'>Save</text>
+<text x='988' y='386' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='start' fill='#777'>ADD EXPENSE</text>
+<rect x='984' y='392' width='212' height='104' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='992' y='400' width='56' height='20' rx='6' fill='#f4f4f4' stroke='#555' stroke-width='1.5'/>
+<text x='998' y='414' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='normal' text-anchor='start' fill='#999'>$ 0.00</text>
+<rect x='1054' y='400' width='134' height='20' rx='6' fill='#f4f4f4' stroke='#555' stroke-width='1.5'/>
+<text x='1060' y='414' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='normal' text-anchor='start' fill='#999'>Note</text>
+<rect x='992' y='428' width='196' height='24' rx='7' fill='#efe3d6' stroke='none' stroke-width='1.5'/>
+<text x='1090.0' y='444' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8.5' font-weight='bold' text-anchor='middle' fill='#8A5F3C'>Add Receipt Photo (camera)</text>
+<rect x='992' y='460' width='196' height='28' rx='7' fill='#B5835A' stroke='none' stroke-width='1.5'/>
+<text x='1090.0' y='478' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='9.5' font-weight='bold' text-anchor='middle' fill='white'>Add Expense</text>
+<text x='988' y='512' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='start' fill='#777'>EXPENSES</text>
+<rect x='984' y='518' width='212' height='94' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<text x='992' y='531' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6' font-weight='normal' text-anchor='start' fill='#777'>Double-tap an expense or tap the trash to delete · Undo</text>
+<line x1='992' y1='538' x2='1188' y2='538' stroke='#bbb'/>
+<rect x='994' y='543' width='24' height='24' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='994' y1='543' x2='1018' y2='567' stroke='#555' stroke-width='1.2'/>
+<line x1='1018' y1='543' x2='994' y2='567' stroke='#555' stroke-width='1.2'/>
+<rect x='1026' y='548' width='70' height='6' rx='3' fill='#ddd' stroke='none' stroke-width='1.5'/>
+<rect x='1026' y='558' width='40' height='5' rx='2.5' fill='#eee' stroke='none' stroke-width='1.5'/>
+<text x='1160' y='559' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='bold' text-anchor='end' fill='#333'>$0.00</text>
+<rect x='1168' y='548' width='12' height='14' rx='2' fill='white' stroke='#999' stroke-width='1'/>
+<line x1='992' y1='572' x2='1188' y2='572' stroke='#bbb'/>
+<rect x='994' y='577' width='24' height='24' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='994' y1='577' x2='1018' y2='601' stroke='#555' stroke-width='1.2'/>
+<line x1='1018' y1='577' x2='994' y2='601' stroke='#555' stroke-width='1.2'/>
+<rect x='1026' y='582' width='70' height='6' rx='3' fill='#ddd' stroke='none' stroke-width='1.5'/>
+<rect x='1026' y='592' width='40' height='5' rx='2.5' fill='#eee' stroke='none' stroke-width='1.5'/>
+<text x='1160' y='593' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='bold' text-anchor='end' fill='#333'>$0.00</text>
+<rect x='1168' y='582' width='12' height='14' rx='2' fill='white' stroke='#999' stroke-width='1'/>
+<rect x='1260' y='150' width='240' height='480' rx='28' fill='white' stroke='#333' stroke-width='2.5'/>
+<rect x='1350.0' y='160' width='60' height='14' rx='7' fill='#333' stroke='none' stroke-width='1.5'/>
+<text x='1278' y='200' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='9' font-weight='normal' text-anchor='start' fill='#555'>‹ Home</text>
+<text x='1380.0' y='200' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='11' font-weight='bold' text-anchor='middle' fill='#333'>Garage</text>
+<line x1='1268' y1='208' x2='1492' y2='208' stroke='#bbb'/>
+<rect x='1274' y='216' width='212' height='98' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='1284' y='224' width='22' height='20' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='1284' y1='224' x2='1306' y2='244' stroke='#555' stroke-width='1.2'/>
+<line x1='1306' y1='224' x2='1284' y2='244' stroke='#555' stroke-width='1.2'/>
+<rect x='1424' y='226' width='52' height='14' rx='7' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<text x='1450' y='236' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7.5' font-weight='bold' text-anchor='middle' fill='#333'>Tidy</text>
+<text x='1284' y='264' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='17' font-weight='bold' text-anchor='start' fill='#333'>$135.00</text>
+<text x='1284' y='277' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7.5' font-weight='normal' text-anchor='start' fill='#777'>left of $150 · Getting around</text>
+<rect x='1284' y='284' width='192' height='5' rx='2.5' fill='#e6e6e6' stroke='none' stroke-width='1.5'/>
+<rect x='1284' y='284' width='19.200000000000003' height='5' rx='2.5' fill='#999' stroke='none' stroke-width='1.5'/>
+<text x='1284' y='304' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6.5' font-weight='normal' text-anchor='start' fill='#777'>What belongs here: Gas, transit, parking, rideshare</text>
+<text x='1278' y='330' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='start' fill='#777'>MONTHLY GOAL</text>
+<rect x='1274' y='336' width='212' height='34' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='1282' y='343' width='154' height='20' rx='6' fill='#f4f4f4' stroke='#555' stroke-width='1.5'/>
+<text x='1290' y='357' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='normal' text-anchor='start' fill='#333'>150</text>
+<text x='1460' y='357' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8.5' font-weight='bold' text-anchor='middle' fill='#B5835A'>Save</text>
+<text x='1278' y='386' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='start' fill='#777'>ADD EXPENSE</text>
+<rect x='1274' y='392' width='212' height='104' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<rect x='1282' y='400' width='56' height='20' rx='6' fill='#f4f4f4' stroke='#555' stroke-width='1.5'/>
+<text x='1288' y='414' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='normal' text-anchor='start' fill='#999'>$ 0.00</text>
+<rect x='1344' y='400' width='134' height='20' rx='6' fill='#f4f4f4' stroke='#555' stroke-width='1.5'/>
+<text x='1350' y='414' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='normal' text-anchor='start' fill='#999'>Note</text>
+<rect x='1282' y='428' width='196' height='24' rx='7' fill='#efe3d6' stroke='none' stroke-width='1.5'/>
+<text x='1380.0' y='444' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8.5' font-weight='bold' text-anchor='middle' fill='#8A5F3C'>Add Receipt Photo (camera)</text>
+<rect x='1282' y='460' width='196' height='28' rx='7' fill='#B5835A' stroke='none' stroke-width='1.5'/>
+<text x='1380.0' y='478' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='9.5' font-weight='bold' text-anchor='middle' fill='white'>Add Expense</text>
+<text x='1278' y='512' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='7' font-weight='bold' text-anchor='start' fill='#777'>EXPENSES</text>
+<rect x='1274' y='518' width='212' height='94' rx='10' fill='white' stroke='#555' stroke-width='1.5'/>
+<text x='1282' y='531' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='6' font-weight='normal' text-anchor='start' fill='#777'>Double-tap an expense or tap the trash to delete · Undo</text>
+<line x1='1282' y1='538' x2='1478' y2='538' stroke='#bbb'/>
+<rect x='1284' y='543' width='24' height='24' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='1284' y1='543' x2='1308' y2='567' stroke='#555' stroke-width='1.2'/>
+<line x1='1308' y1='543' x2='1284' y2='567' stroke='#555' stroke-width='1.2'/>
+<rect x='1316' y='548' width='70' height='6' rx='3' fill='#ddd' stroke='none' stroke-width='1.5'/>
+<rect x='1316' y='558' width='40' height='5' rx='2.5' fill='#eee' stroke='none' stroke-width='1.5'/>
+<text x='1450' y='559' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='bold' text-anchor='end' fill='#333'>$0.00</text>
+<rect x='1458' y='548' width='12' height='14' rx='2' fill='white' stroke='#999' stroke-width='1'/>
+<line x1='1282' y1='572' x2='1478' y2='572' stroke='#bbb'/>
+<rect x='1284' y='577' width='24' height='24' rx='3' fill='white' stroke='#555' stroke-width='1.5'/>
+<line x1='1284' y1='577' x2='1308' y2='601' stroke='#555' stroke-width='1.2'/>
+<line x1='1308' y1='577' x2='1284' y2='601' stroke='#555' stroke-width='1.2'/>
+<rect x='1316' y='582' width='70' height='6' rx='3' fill='#ddd' stroke='none' stroke-width='1.5'/>
+<rect x='1316' y='592' width='40' height='5' rx='2.5' fill='#eee' stroke='none' stroke-width='1.5'/>
+<text x='1450' y='593' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='8' font-weight='bold' text-anchor='end' fill='#333'>$0.00</text>
+<rect x='1458' y='582' width='12' height='14' rx='2' fill='white' stroke='#999' stroke-width='1'/>
+<text x='220.0' y='664' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='16' font-weight='bold' text-anchor='middle' fill='#2B2118'>1. Home</text>
+<text x='220.0' y='684' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='11.5' font-weight='normal' text-anchor='middle' fill='#6B5B4A'>Free API (currency) · Enum chips</text>
+<text x='220.0' y='701' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='11.5' font-weight='normal' text-anchor='middle' fill='#6B5B4A'>Tap a room → passes its data</text>
+<text x='510.0' y='664' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='16' font-weight='bold' text-anchor='middle' fill='#2B2118'>2. Living Room</text>
+<text x='510.0' y='684' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='11.5' font-weight='normal' text-anchor='middle' fill='#6B5B4A'>Fun money</text>
+<text x='800.0' y='664' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='16' font-weight='bold' text-anchor='middle' fill='#2B2118'>3. Kitchen</text>
+<text x='800.0' y='684' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='11.5' font-weight='normal' text-anchor='middle' fill='#6B5B4A'>Food</text>
+<text x='1090.0' y='664' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='16' font-weight='bold' text-anchor='middle' fill='#2B2118'>4. Bedroom</text>
+<text x='1090.0' y='684' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='11.5' font-weight='normal' text-anchor='middle' fill='#6B5B4A'>Bills and rent</text>
+<text x='1380.0' y='664' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='16' font-weight='bold' text-anchor='middle' fill='#2B2118'>5. Garage</text>
+<text x='1380.0' y='684' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='11.5' font-weight='normal' text-anchor='middle' fill='#6B5B4A'>Getting around</text>
+<path d='M390,144 V136 H1500 V144' fill='none' stroke='#B5835A' stroke-width='2'/>
+<text x='945.0' y='128' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#B5835A'>Each room screen: set a goal · add expense + receipt photo (camera) · saved on device · double-tap to delete</text>
+<line x1='346' y1='390.0' x2='382' y2='390.0' stroke='#B5835A' stroke-width='2.5'/>
+<polygon points='382,384.0 392,390.0 382,396.0' fill='#B5835A'/>
+<text x='800.0' y='850' font-family='Helvetica Neue, Helvetica, Arial, sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='#2B2118'>App flow:  Home  →  tap a room  →  that room’s screen  →  ‹ Home</text>
+</svg>

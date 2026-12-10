@@ -39,6 +39,8 @@ Each room reacts to spending, always in a warm, encouraging tone:
 
 ## Wireframes
 
+![Arca wireframes](docs/wireframes.png)
+
 Hand-drawn sketches: [`docs/sketch-original.jpg`](docs/sketch-original.jpg) and [`docs/sketch-home-screen.jpg`](docs/sketch-home-screen.jpg).
 
 **Home screen**
