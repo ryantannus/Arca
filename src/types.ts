@@ -29,6 +29,8 @@ export type RoomParams = {
   category: Category;
   roomName: string;
   emoji: string;
+  label: string; // friendly name for the category, e.g. "Fun money"
+  examples: string; // what kind of spending belongs in this room
 };
 
 // Every screen in the app and the params it receives
@@ -42,10 +44,22 @@ export type RootStackParamList = {
 
 // The 4 rooms of the house, in the order of the sketch (Room 1 - Room 4)
 export const ROOMS: { screen: Exclude<keyof RootStackParamList, 'Home'>; params: RoomParams }[] = [
-  { screen: 'LivingRoom', params: { category: Category.Fun, roomName: 'Living Room', emoji: '🛋️' } },
-  { screen: 'Kitchen', params: { category: Category.Food, roomName: 'Kitchen', emoji: '🍳' } },
-  { screen: 'Bedroom', params: { category: Category.Bills, roomName: 'Bedroom', emoji: '🛏️' } },
-  { screen: 'Garage', params: { category: Category.Transport, roomName: 'Garage', emoji: '🚗' } },
+  {
+    screen: 'LivingRoom',
+    params: { category: Category.Fun, roomName: 'Living Room', emoji: '🛋️', label: 'Fun money', examples: 'Going out, movies, hobbies, games, streaming' },
+  },
+  {
+    screen: 'Kitchen',
+    params: { category: Category.Food, roomName: 'Kitchen', emoji: '🍳', label: 'Food', examples: 'Groceries, restaurants, coffee, takeout' },
+  },
+  {
+    screen: 'Bedroom',
+    params: { category: Category.Bills, roomName: 'Bedroom', emoji: '🛏️', label: 'Bills and rent', examples: 'Rent, utilities, phone, internet, insurance' },
+  },
+  {
+    screen: 'Garage',
+    params: { category: Category.Transport, roomName: 'Garage', emoji: '🚗', label: 'Getting around', examples: 'Gas, transit, parking, rideshare, car repairs' },
+  },
 ];
 
 export const DEFAULT_BUDGETS: Budgets = {
@@ -64,8 +78,9 @@ export function getRoomStatus(spent: number, budget: number): RoomStatus {
   return RoomStatus.Tidy;
 }
 
-export const STATUS_LOOK: Record<RoomStatus, { emoji: string; color: string; message: string }> = {
-  [RoomStatus.Tidy]: { emoji: '✨', color: '#FFF4DC', message: 'Clean and cozy!' },
-  [RoomStatus.Cluttered]: { emoji: '🧦', color: '#F3E3C3', message: 'A little cluttered, almost at your goal.' },
-  [RoomStatus.Messy]: { emoji: '🧹', color: '#D9CBB5', message: 'Needs some tidying. It will clean up as you get back on track.' },
+// How each status looks: room background, plus text/background colors for the status chip
+export const STATUS_LOOK: Record<RoomStatus, { emoji: string; color: string; chipText: string; chipBg: string }> = {
+  [RoomStatus.Tidy]: { emoji: '✨', color: '#FFF4DC', chipText: '#3F5530', chipBg: '#E7EEDD' },
+  [RoomStatus.Cluttered]: { emoji: '🧦', color: '#F3E3C3', chipText: '#7A4510', chipBg: '#F6E6CF' },
+  [RoomStatus.Messy]: { emoji: '🧹', color: '#D9CBB5', chipText: '#8E2E22', chipBg: '#F6DDD8' },
 };

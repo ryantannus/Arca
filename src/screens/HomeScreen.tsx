@@ -1,10 +1,11 @@
 // Home screen: the house with 4 rooms (2×2 grid from the sketch) + live currency line from the API.
 import React, { useEffect, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Alert, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { useBudget } from '../BudgetContext';
 import { fetchUsdRates, RatesResponse } from '../api';
 import { getRoomStatus, RoomStatus, ROOMS, RootStackParamList, STATUS_LOOK } from '../types';
+import StatusChip from '../components/StatusChip';
 
 type Props = NativeStackScreenProps<RootStackParamList, 'Home'>;
 
@@ -31,7 +32,6 @@ export default function HomeScreen({ navigation }: Props) {
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.container}>
       <Text style={styles.logo}>ARCA</Text>
-      <Text style={styles.tagline}>Your budget, as a cozy home</Text>
 
       <View style={styles.totalCard}>
         <Text style={styles.totalLabel}>Spent this month</Text>
@@ -52,7 +52,7 @@ export default function HomeScreen({ navigation }: Props) {
       <View style={styles.roof} />
       <View style={styles.house}>
         {ROOMS.map((room) => {
-          const { category, roomName, emoji } = room.params;
+          const { category, roomName, emoji, label, examples } = room.params;
           const spent = spentThisMonth(category);
           const budget = budgets[category];
           const status = getRoomStatus(spent, budget);
@@ -65,11 +65,19 @@ export default function HomeScreen({ navigation }: Props) {
               // ★ DATA PASSING — send this room's info to its screen
               onPress={() => navigation.navigate(room.screen, room.params)}
             >
+              {/* ⓘ explains what spending belongs in this room */}
+              <Pressable
+                style={styles.info}
+                hitSlop={12}
+                accessibilityLabel={`What goes in the ${roomName}?`}
+                onPress={() => Alert.alert(`What goes in the ${roomName}?`, `${label}: ${examples}`)}
+              >
+                <Text style={styles.infoText}>ⓘ</Text>
+              </Pressable>
               <Text style={styles.roomEmoji}>{emoji}</Text>
               <Text style={styles.roomName}>{roomName}</Text>
-              <Text style={styles.roomCategory}>
-                {category} {look.emoji}
-              </Text>
+              <Text style={styles.roomCategory}>{label}</Text>
+              <StatusChip status={status} style={{ alignSelf: 'center' }} />
               <View style={styles.barTrack}>
                 <View style={[styles.barFill, { width: `${pct * 100}%`, backgroundColor: status === RoomStatus.Messy ? '#B5654A' : '#B5835A' }]} />
               </View>
@@ -88,7 +96,6 @@ export default function HomeScreen({ navigation }: Props) {
           </Text>
         </View>
       )}
-      <Text style={styles.hint}>Tap a room to see its details and goal</Text>
     </ScrollView>
   );
 }
@@ -96,8 +103,9 @@ export default function HomeScreen({ navigation }: Props) {
 const styles = StyleSheet.create({
   screen: { backgroundColor: '#FBF6EC' },
   container: { padding: 20, paddingTop: 70, alignItems: 'center' },
-  logo: { fontSize: 44, fontWeight: '900', letterSpacing: 6, color: '#4A3B2A' },
-  tagline: { fontSize: 14, color: '#8A7457', marginBottom: 16 },
+  logo: { fontSize: 44, fontWeight: '900', letterSpacing: 6, color: '#4A3B2A', marginBottom: 16 },
+  info: { position: 'absolute', top: 6, right: 6, width: 32, height: 32, alignItems: 'center', justifyContent: 'center' },
+  infoText: { fontSize: 20, color: '#8A5F3C' },
   totalCard: { width: '100%', backgroundColor: '#FFFDF8', borderRadius: 14, padding: 14, alignItems: 'center', borderWidth: 1, borderColor: '#E8D9BC', marginBottom: 20 },
   totalLabel: { color: '#8A7457' },
   total: { fontSize: 28, fontWeight: '800', color: '#4A3B2A' },
@@ -107,11 +115,10 @@ const styles = StyleSheet.create({
   room: { width: 164, height: 164, padding: 10, justifyContent: 'center', alignItems: 'center' },
   roomEmoji: { fontSize: 34 },
   roomName: { fontSize: 16, fontWeight: '700', color: '#4A3B2A' },
-  roomCategory: { fontSize: 13, color: '#8A7457' },
+  roomCategory: { fontSize: 13, color: '#6B5B4A', marginBottom: 4 },
   barTrack: { width: '90%', height: 8, backgroundColor: '#E8D9BC', borderRadius: 4, marginTop: 6, overflow: 'hidden' },
   barFill: { height: '100%' },
   roomMoney: { fontSize: 13, color: '#4A3B2A', marginTop: 4 },
   alert: { width: '100%', backgroundColor: '#FFF1D6', borderRadius: 12, padding: 12, marginTop: 16 },
   alertText: { color: '#6B4E2E', textAlign: 'center' },
-  hint: { color: '#9C8A70', marginTop: 12, fontSize: 13 },
 });
